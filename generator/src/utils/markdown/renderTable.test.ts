@@ -28,7 +28,7 @@ describe('renderTable', () => {
         ],
       );
     }).toThrowErrorMatchingInlineSnapshot(
-      `"All rows must have the same number of columns"`,
+      `[TypeError: All rows must have the same number of columns]`,
     );
   });
 });
